@@ -5,7 +5,7 @@ const RootLayout = () => {
     <Stack
       screenOptions={{
         headerStyle: {
-          backgroundColor: "#047900ff",
+          backgroundColor: "#b08b35ff",
         },
         headerTintColor: "#fff",
         headerTitleStyle: {

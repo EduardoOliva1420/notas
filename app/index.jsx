@@ -43,7 +43,7 @@ const styles = StyleSheet.create({
   },
   subtitulo: {
     fontSize: 16,
-    color: "#666",
+    color: "#8c2828ff",
     textAlign: "center",
     marginBottom: 20,
   },
